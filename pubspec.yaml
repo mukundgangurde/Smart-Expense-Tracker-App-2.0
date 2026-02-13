@@ -1,0 +1,41 @@
+name: expense_tracker_pro
+description: A comprehensive expense and income tracker with analytics
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Local storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  
+  # Charts
+  fl_chart: ^0.66.0
+  
+  # Date formatting and currency
+  intl: ^0.18.1
+  
+  # Icons
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # Hive code generation
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.6
+  
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  # Uncomment and add logo if you have one
+  # assets:
+  #   - assets/images/logo.png
